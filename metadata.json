@@ -1,0 +1,6 @@
+{
+  "name": "CivilsAI",
+  "description": "An UPSC GS Mains PYQ analyzer and answer evaluation app using Gemini AI, with toppers standards grading and detailed progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
